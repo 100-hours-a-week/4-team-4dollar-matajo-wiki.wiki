@@ -4,8 +4,8 @@ Welcome to the 4-team-4dollar-matajo-wiki wiki!
 <h1>소개</h1>
     <ul>
         <li><a href="https://github.com/100-hours-a-week/4-team-4dollar-matajo-wiki/wiki/%EB%A7%88%ED%83%80%EC%A1%B0-:-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%86%8C%EA%B0%9C">서비스 소개</a></li>
-        <li><a href="https://github.com/100-hours-a-week/4-team-4dollar-matajo-wiki/wiki/%EB%A7%88%ED%83%80%EC%A1%B0-:-%EC%A3%BC%EC%9A%94%EA%B8%B0%EB%8A%A5"></a>만든 사람들</li>
-        <li><a href=""></a>주요 기능</li>
+        <li><a href=""></a>만든 사람들</li>
+        <li><a href="https://github.com/100-hours-a-week/4-team-4dollar-matajo-wiki/wiki/%EB%A7%88%ED%83%80%EC%A1%B0-:-%EC%A3%BC%EC%9A%94%EA%B8%B0%EB%8A%A5">주요기능</a></li>
     </ul>
 <h1>기획</h1>
     <ul>
