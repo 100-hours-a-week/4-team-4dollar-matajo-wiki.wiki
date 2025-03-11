@@ -1,4 +1,4 @@
-<h1><a herf="https://github.com/100-hours-a-week/4-team-4dollar-matajo-wiki/wiki">HOME</a></h1>
+<h1><a href="https://github.com/100-hours-a-week/4-team-4dollar-matajo-wiki/wiki">HOME</a></h1>
 <h1>소개</h1>
     <ul>
         <li><a href=""></a>서비스 소개</li>
