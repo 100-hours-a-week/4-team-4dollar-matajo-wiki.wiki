@@ -7,13 +7,22 @@
     </ul>
 <h1>기획</h1>
     <ul>
+        <li><a href=""></a>Figma</li>
+        <li><a href=""></a>ERD</li>
         <li><a href=""></a>API 명세서</li>
-        <li><a href=""></a></li>
+        <li><a href=""></a>Swagger</li>
     </ul>
 <h1>아키텍처</h1>
     <ul>
         <li><a href=""></a>아키텍처 이미지</li>
         <li><a href=""></a></li>
+    </ul>
+<h1>깃허브</h1>
+    <ul>
+        <h3>🖥Front-End</h3>
+        <a href="https://github.com/100-hours-a-week/4-team-4dollar-matajo-fe">GitHub</a>
+        <h3>🖥Back-End</h3>
+        <a href="https://github.com/100-hours-a-week/4-team-4dollar-matajo-be">GitHub</a>
     </ul>
 <h1>기능</h1>
     <ul>
