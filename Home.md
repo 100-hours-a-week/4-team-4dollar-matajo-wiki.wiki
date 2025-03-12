@@ -27,3 +27,8 @@ Welcome to the 4-team-4dollar-matajo-wiki wiki!
         <li><a href=""></a></li>
         <li><a href=""></a></li>
     </ul>
+<h1>공통사항</h1>
+    <ul>
+        <li><a href="">코드컨벤션</a></li>
+        <li><a href="">커밋 그라운드 룰</a></li>
+    </ul>
