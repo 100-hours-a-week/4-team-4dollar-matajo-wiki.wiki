@@ -30,5 +30,5 @@ Welcome to the 4-team-4dollar-matajo-wiki wiki!
 <h1>공통사항</h1>
     <ul>
         <li><a href="">코드컨벤션</a></li>
-        <li><a href="">커밋 그라운드 룰</a></li>
+        <li><a href="https://github.com/100-hours-a-week/4-team-4dollar-matajo-wiki/wiki/%EC%BB%A4%EB%B0%8B-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">커밋 그라운드 룰</a></li>
     </ul>
